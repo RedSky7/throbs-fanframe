@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local test / sample art — streamers point FanFrame at an absolute path,
+# no need to check sample fan-art into the repo.
+/fanart/
+/test_fanart/
